@@ -1,0 +1,14 @@
+.formGroup{
+    display: flex;
+    flex-direction: column;
+}
+.formulaire{
+    width: 500px;
+    margin: auto;
+}
+
+.btn-contact{
+    position: fixed;
+    right: 10px;
+    bottom: 10px;
+}

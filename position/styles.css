@@ -1,0 +1,40 @@
+.group{
+    background-color: dimgray;
+        /* background-color: aqua; */
+    
+
+}
+
+
+.relative{
+    background-color: brown;
+    width: 200px;
+    height: 100px;
+
+    
+    
+}
+
+.absolue{
+    /* background-color: aqua; */
+    background-image: url('../ImagesFile/processorlogo.jpg'); 
+    background-size: contain;
+    background-repeat: no-repeat;
+    /* background-size: ; */
+    width: 500px;
+    height: 100px;
+}
+
+.fixed{
+    background-color: rgb(118, 6, 41);
+    width: 200px;
+    height: 100px;
+ 
+}
+
+.sticky{
+    background-color: rgb(112, 110, 73);
+    width: 200px;
+    height: 100px;
+}
+

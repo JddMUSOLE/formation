@@ -1,0 +1,9 @@
+/* .btnAnnuler{
+    width: 150px;
+} */
+
+.boutons{
+    width: 600px;
+    display: flex;
+    justify-content: space-between;
+}

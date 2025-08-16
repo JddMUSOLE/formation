@@ -1,0 +1,129 @@
+
+
+
+
+body{
+    margin: 0;
+    padding: 0;
+    background-color: #f6d3d8;
+     font-family: "Roboto Condensed", sans-serif;
+}
+
+.Meteo{
+    width: 100px;
+}
+
+.logo{
+    text-align: center;
+    font-weight: bold;
+    margin: 16px 40px;
+    font-size: 20px;
+}
+.Entete{
+    display: flex;
+    justify-content: space-between;
+    color: #1861b5;
+     font-weight: bold;
+}
+nav  .Liste{
+    display: flex;
+    justify-content: space-around;
+    margin-right: 40px;
+   
+}
+
+nav  .Liste li a{
+    text-decoration: none;
+    color: inherit;
+
+}
+
+nav  .Liste li{
+    list-style: none;
+    padding: 4px;
+}
+
+footer{
+    text-align: center;
+    font-weight: bold;
+    margin-top: 50px;
+    margin-bottom: 40px;
+}
+
+.course{
+    display: flex;
+    background-color: #ffffff;
+    margin-left: 30px;
+    margin-right: 30px;
+
+}
+
+.Titre1{
+ margin-left: 30px;
+
+}
+
+.mesBouton{
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.mesBouton button[type="button"]{
+    flex: 1;
+    background-color: #F4365B;
+    border: none;
+    padding-top: 7px;
+    padding-bottom: 7px;
+    color: #ffffff;
+      font-weight: bold;
+}
+
+.mesBouton button[type*="sub"]{
+    flex: 1;
+    background-color: #49E350;
+    border: none;
+     padding-top: 7px;
+    padding-bottom: 7px;
+    color: #ffffff;
+    border-bottom-right-radius: 10px;
+    font-weight: bold;
+}
+
+.detailcourse{
+    margin-bottom: 8px;
+}
+
+h3{
+    margin-top: 8px;
+    margin-bottom: 8px;
+}
+
+.dateCourse{
+    display: flex;
+    
+   width: 100px;
+
+    text-align: center;
+ padding: 30px;
+ padding-bottom: 0px;
+   flex-direction: column;
+ 
+    /* height: 40px; */
+}
+
+.groupe{
+    margin-left: 0;
+    padding-bottom: 0px;
+    margin-bottom: 0px;
+}
+
+.course{
+    border-radius: 10px;
+    box-shadow: 2px 2px 0px black;
+    margin-top: 10px;
+  
+   
+}
+
+

@@ -1,0 +1,32 @@
+td,th{
+    border: 2px solid black;
+}
+
+div{
+   
+    padding: 8px;
+    
+    float: left;
+    box-shadow: 7px 7px 3px rgb(175, 175, 175);
+}
+
+table{
+     border: 5px solid rgb(158, 155, 155);
+    padding: 5px;
+
+}
+
+.centre{
+    text-align: center;
+    font-weight: bold;
+}
+
+.Image1cellule{
+    font-size: 10px;
+    
+}
+
+.Image1cellule > img{
+   font-size: 2em; /* L'élément img aura de texte de taille 20px */
+}
+
